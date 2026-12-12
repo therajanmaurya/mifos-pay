@@ -22,13 +22,16 @@ apple:
     ios_app_id_demo: 1:728434912738:ios:86a7badfaed88b841a1dbb
     ios_app_id: 1:728434912738:ios:86a7badfaed88b841a1dbb   # firebase.ios.app.id — cmp-ios/iosApp/GoogleService-Info.plist (org.mifospay)
   testers:
-    internal_group: Internal Testers         # apple.testers.internal.group
+    internal_group: mifos-mobile-apps        # apple.testers.internal.group (operator-confirmed 2026-12-12: org roster group, not Apple's default "Internal Testers")
     external_group: mifos-mobile-apps        # apple.testers.external.group — deployment/ios/testflight distribution_groups
     external_public_link: "true"             # apple.testers.external.public.link
     # External TestFlight tester roster (emails — PUBLIC identifiers, not secrets). deployment/_shared/config.rb
     # #sync_testflight_testers reads this list and adds each as an external beta tester on the group.
     # For an org-shared roster, materialize this from your org SoT. Leave empty for public-link-only.
-    external_emails: []                      # apple.testers.external.emails — e.g. [alice@example.com, bob@example.com]
+    external_emails:  # roster materialized from _org/company.yaml by deploy-testers-roster-sync.sh
+      - rajanmaurya154@gmail.com
+      - edcable@gmail.com
+      - skniyajali0@gmail.com
   keywords: 'wallet,payments,transfer,sendmoney,QRpay,invoice,card,linkbank,KYC,merchant'  # store.ios.keywords — real, from dev fastlane/metadata/ios/en-US/keywords.txt
   category: 'FINANCE'                          # store.ios.category — real, from dev fastlane/metadata/ios/primary_category.txt
   ios:
