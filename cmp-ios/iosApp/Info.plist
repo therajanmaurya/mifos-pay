@@ -26,6 +26,8 @@
 	<true/>
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>This app does not use Bluetooth. This message is required for compliance only.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Mifos Pay uses the camera to scan QR codes for payments and transfers.</string>
 	<key>NSContactsUsageDescription</key>
 	<string>This app does not access your contacts. This message is required for compliance only.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
